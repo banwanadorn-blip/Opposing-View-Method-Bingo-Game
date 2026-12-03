@@ -1,0 +1,4 @@
+bingo-game/
+├── index.html      (หน้าเลือกบทบาท)
+├── teacher.html    (หน้าครู)
+└── student.html    (หน้านักเรียน)
